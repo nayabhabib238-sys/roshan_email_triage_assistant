@@ -1,0 +1,422 @@
+[
+  {
+    "id": "EM-001",
+    "from": "Marcus Nguyen",
+    "subject": "Statement of payments made",
+    "body": "Good afternoon,\n\nCould you send a statement showing all repayments I have made on loan LN-19880 so far and the remaining balance?\n\nMarcus Nguyen",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-002",
+    "from": "Sam Silva",
+    "subject": "Complaint about rude staff",
+    "body": "Dear Sir or Madam,\n\nThe advisor I spoke to on 16 May 2026 was dismissive and rude when I asked about my home improvement loan. I expect an apology and a review of how your staff speak to customers.\n\nSam Silva",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-003",
+    "from": "Maria Walsh",
+    "subject": "Early settlement figure",
+    "body": "Dear team,\n\nI would like to pay off loan LN-71993 in full. Please send me the settlement amount as of 28 Jul 2026 and any early repayment charges.\n\nRegards,\nMaria Walsh",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-004",
+    "from": "Aisha Adeyemi",
+    "subject": "Direct debit failed",
+    "body": "Hi,\n\nMy direct debit for loan RC-36365 bounced on 09 Jun 2026. I have since topped up my account. Can you collect the payment again?\n\nAisha Adeyemi",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-005",
+    "from": "Kofi Ivanov",
+    "subject": "Formal complaint - wrong charge",
+    "body": "To whom it may concern,\n\nI was charged a late fee of $25,000 on 11 Oct 2026 even though my payment arrived on time. This is unacceptable. I want the fee refunded and a written explanation.\n\nKofi Ivanov",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-006",
+    "from": "Hannah Brandt",
+    "subject": "Can I increase my requested amount?",
+    "body": "Hello,\n\nI applied for $500 last week but I now need a bit more. Is it possible to change the amount before the application is approved?\n\nHannah Brandt",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-007",
+    "from": "Jun Reyes",
+    "subject": "Interest rate on new loan",
+    "body": "Good morning,\n\nBefore I apply for a home improvement loan of $8,000, could you tell me the current interest rate and whether there is an arrangement fee?\n\nJun Reyes",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-008",
+    "from": "Nadia Brandt",
+    "subject": "Early settlement figure",
+    "body": "Dear team,\n\nI would like to pay off loan RC-73788 in full. Please send me the settlement amount as of 21 Mar 2026 and any early repayment charges.\n\nRegards,\nNadia Brandt",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-009",
+    "from": "Peter Silva",
+    "subject": "Still waiting for my refund",
+    "body": "Dear team,\n\nYou promised to refund $380 within 10 working days. It has now been 4 weeks. This is the second time I am writing and I am extremely frustrated.\n\nPeter Silva",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-010",
+    "from": "Jun Silva",
+    "subject": "Opening hours over the holidays",
+    "body": "Hi,\n\nAre your branches open between Christmas and New Year? I need to drop off a form.\n\nJun Silva",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-011",
+    "from": "Ravi Khan",
+    "subject": "Status of my application RC-99593",
+    "body": "Hi,\n\nI submitted a loan application (RC-99593) on 06 Feb 2026 and have not heard anything. Can you tell me where it is in the process?\n\nRegards,\nRavi Khan",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-012",
+    "from": "Priya Fischer",
+    "subject": "Still waiting for my refund",
+    "body": "Dear team,\n\nYou promised to refund $25,000 within 10 working days. It has now been 5 weeks. This is the second time I am writing and I am extremely frustrated.\n\nPriya Fischer",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-013",
+    "from": "Nadia Costa",
+    "subject": "Do you offer savings accounts?",
+    "body": "Good morning,\n\nI am a current customer and wondered whether you also offer savings products, or only loans.\n\nNadia Costa",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-014",
+    "from": "Kofi Novak",
+    "subject": "Opening hours over the holidays",
+    "body": "Hi,\n\nAre your branches open between Christmas and New Year? I need to drop off a form.\n\nKofi Novak",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-015",
+    "from": "Ravi Novak",
+    "subject": "Terrible service from your call centre",
+    "body": "Hello,\n\nI have called 2 times about loan LN-31299 and each time I was cut off or told someone would ring me back. Nobody did. I am very unhappy and want this escalated.\n\nRavi Novak",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-016",
+    "from": "Tomas Hart",
+    "subject": "Applying for a home improvement loan",
+    "body": "Hello,\n\nI would like to apply for a home improvement loan of about $500. Could you tell me what documents I need to send and how long a decision usually takes?\n\nThanks,\nTomas Hart",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-017",
+    "from": "Aisha Ivanov",
+    "subject": "Applying for a personal loan",
+    "body": "Hello,\n\nI would like to apply for a personal loan of about $150. Could you tell me what documents I need to send and how long a decision usually takes?\n\nThanks,\nAisha Ivanov",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-018",
+    "from": "Lena Brandt",
+    "subject": "Terrible service from your call centre",
+    "body": "Hello,\n\nI have called 4 times about loan RC-82512 and each time I was cut off or told someone would ring me back. Nobody did. I am very unhappy and want this escalated.\n\nLena Brandt",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-019",
+    "from": "Peter Adeyemi",
+    "subject": "Missed payment on loan LN-31798",
+    "body": "Hello,\n\nI missed this month's instalment on loan LN-31798 because my salary was delayed. I can pay $240 on 28 Jul 2026. Please let me know if there is a late fee.\n\nPeter Adeyemi",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-020",
+    "from": "Daniel Hart",
+    "subject": "Status of my application LN-76237",
+    "body": "Hi,\n\nI submitted a loan application (LN-76237) on 05 Nov 2026 and have not heard anything. Can you tell me where it is in the process?\n\nRegards,\nDaniel Hart",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-021",
+    "from": "Nadia Costa",
+    "subject": "How do I log in to the online portal?",
+    "body": "Dear team,\n\nI cannot find the link to the customer portal and I forgot my username. Could you point me in the right direction?\n\nNadia Costa",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-022",
+    "from": "Tomas Fischer",
+    "subject": "Complaint about rude staff",
+    "body": "Dear Sir or Madam,\n\nThe advisor I spoke to on 03 Aug 2026 was dismissive and rude when I asked about my car loan. I expect an apology and a review of how your staff speak to customers.\n\nTomas Fischer",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-023",
+    "from": "Daniel Okafor",
+    "subject": "Application rejected without explanation",
+    "body": "Hi,\n\nMy small business loan application LN-10464 was declined and nobody will tell me why. I find this unfair and want to make a formal complaint.\n\nDaniel Okafor",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-024",
+    "from": "Maria Costa",
+    "subject": "Eligibility question for small business loan",
+    "body": "Hi,\n\nI have been self-employed for 18 months. Am I eligible to apply for a small business loan, and what income proof would you accept?\n\nBest,\nMaria Costa",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-025",
+    "from": "Daniel Moreau",
+    "subject": "Direct debit failed",
+    "body": "Hi,\n\nMy direct debit for loan LN-35112 bounced on 08 Apr 2026. I have since topped up my account. Can you collect the payment again?\n\nDaniel Moreau",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-026",
+    "from": "Sam Okafor",
+    "subject": "Status of my application RC-71348",
+    "body": "Hi,\n\nI submitted a loan application (RC-71348) on 28 Sep 2026 and have not heard anything. Can you tell me where it is in the process?\n\nRegards,\nSam Okafor",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-027",
+    "from": "Peter Moreau",
+    "subject": "Documents for loan application",
+    "body": "Dear team,\n\nI am attaching my last three payslips and bank statements for my car loan application. Please confirm you have everything you need to proceed.\n\nPeter Moreau",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-028",
+    "from": "Omar Okafor",
+    "subject": "Applying for a car loan",
+    "body": "Hello,\n\nI would like to apply for a car loan of about $240. Could you tell me what documents I need to send and how long a decision usually takes?\n\nThanks,\nOmar Okafor",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-029",
+    "from": "Luca Moreau",
+    "subject": "Change of address",
+    "body": "Hello,\n\nI have moved house. How do I update my address and phone number on my account?\n\nThanks,\nLuca Moreau",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-030",
+    "from": "Lena Hart",
+    "subject": "Formal complaint - wrong charge",
+    "body": "To whom it may concern,\n\nI was charged a late fee of $3,500 on 18 Apr 2026 even though my payment arrived on time. This is unacceptable. I want the fee refunded and a written explanation.\n\nLena Hart",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-031",
+    "from": "Priya Fischer",
+    "subject": "Request to change my payment date",
+    "body": "Hi,\n\nMy salary now arrives on the 25th. Can the due date for loan LN-77391 be moved from the 5th to the 28th?\n\nThanks,\nPriya Fischer",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-032",
+    "from": "Tomas Costa",
+    "subject": "Struggling to keep up with repayments",
+    "body": "Hello,\n\nI have lost some income and am finding the $3,500 monthly payment difficult. Could we discuss a temporary reduction or a payment plan for loan AP-63883?\n\nTomas Costa",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-033",
+    "from": "Tomas Costa",
+    "subject": "Documents for loan application",
+    "body": "Dear team,\n\nI am attaching my last three payslips and bank statements for my home improvement loan application. Please confirm you have everything you need to proceed.\n\nTomas Costa",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-034",
+    "from": "Jun Adeyemi",
+    "subject": "Can I increase my requested amount?",
+    "body": "Hello,\n\nI applied for $3,500 last week but I now need a bit more. Is it possible to change the amount before the application is approved?\n\nJun Adeyemi",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-035",
+    "from": "Kofi Ivanov",
+    "subject": "Documents for loan application",
+    "body": "Dear team,\n\nI am attaching my last three payslips and bank statements for my small business loan application. Please confirm you have everything you need to proceed.\n\nKofi Ivanov",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-036",
+    "from": "Priya Walsh",
+    "subject": "Interest rate on new loan",
+    "body": "Good morning,\n\nBefore I apply for a home improvement loan of $3,500, could you tell me the current interest rate and whether there is an arrangement fee?\n\nPriya Walsh",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-037",
+    "from": "Hannah Fischer",
+    "subject": "Incorrect data on my credit file",
+    "body": "Hello,\n\nYou reported a missed payment to the credit agencies for 16 Oct 2026, but I never missed it. This is damaging my credit score. Please correct it immediately; I am considering taking this further.\n\nHannah Fischer",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-038",
+    "from": "Nadia Fischer",
+    "subject": "Statement of payments made",
+    "body": "Good afternoon,\n\nCould you send a statement showing all repayments I have made on loan LN-39451 so far and the remaining balance?\n\nNadia Fischer",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-039",
+    "from": "Mei Walsh",
+    "subject": "Missed payment on loan LN-19305",
+    "body": "Hello,\n\nI missed this month's instalment on loan LN-19305 because my salary was delayed. I can pay $500 on 20 Nov 2026. Please let me know if there is a late fee.\n\nMei Walsh",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-040",
+    "from": "Kofi Reyes",
+    "subject": "Complaint about rude staff",
+    "body": "Dear Sir or Madam,\n\nThe advisor I spoke to on 17 May 2026 was dismissive and rude when I asked about my home improvement loan. I expect an apology and a review of how your staff speak to customers.\n\nKofi Reyes",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-041",
+    "from": "Elena Adeyemi",
+    "subject": "Change of address",
+    "body": "Hello,\n\nI have moved house. How do I update my address and phone number on my account?\n\nThanks,\nElena Adeyemi",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-042",
+    "from": "Luca Adeyemi",
+    "subject": "Struggling to keep up with repayments",
+    "body": "Hello,\n\nI have lost some income and am finding the $25,000 monthly payment difficult. Could we discuss a temporary reduction or a payment plan for loan LN-26828?\n\nLuca Adeyemi",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-043",
+    "from": "Ravi Adeyemi",
+    "subject": "Eligibility question for home improvement loan",
+    "body": "Hi,\n\nI have been self-employed for 8 months. Am I eligible to apply for a home improvement loan, and what income proof would you accept?\n\nBest,\nRavi Adeyemi",
+    "expected_queue": "loan_application"
+  },
+  {
+    "id": "EM-044",
+    "from": "Jun Ivanov",
+    "subject": "Feedback on your new website",
+    "body": "Hi,\n\nJust a quick note: the new website is easier to use than the old one. Nice work. One question though: where can I find your privacy policy?\n\nJun Ivanov",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-045",
+    "from": "Omar Walsh",
+    "subject": "Change of address",
+    "body": "Hello,\n\nI have moved house. How do I update my address and phone number on my account?\n\nThanks,\nOmar Walsh",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-046",
+    "from": "Omar Brandt",
+    "subject": "How do I log in to the online portal?",
+    "body": "Dear team,\n\nI cannot find the link to the customer portal and I forgot my username. Could you point me in the right direction?\n\nOmar Brandt",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-047",
+    "from": "Marcus Costa",
+    "subject": "Opening hours over the holidays",
+    "body": "Hi,\n\nAre your branches open between Christmas and New Year? I need to drop off a form.\n\nMarcus Costa",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-048",
+    "from": "Daniel Walsh",
+    "subject": "Terrible service from your call centre",
+    "body": "Hello,\n\nI have called 5 times about loan LN-87992 and each time I was cut off or told someone would ring me back. Nobody did. I am very unhappy and want this escalated.\n\nDaniel Walsh",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-049",
+    "from": "Maria Costa",
+    "subject": "Application rejected without explanation",
+    "body": "Hi,\n\nMy home improvement loan application AP-61876 was declined and nobody will tell me why. I find this unfair and want to make a formal complaint.\n\nMaria Costa",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-050",
+    "from": "Amira Walsh",
+    "subject": "Feedback on your new website",
+    "body": "Hi,\n\nJust a quick note: the new website is easier to use than the old one. Nice work. One question though: where can I find your privacy policy?\n\nAmira Walsh",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-051",
+    "from": "Sam Walsh",
+    "subject": "Request for a letter confirming my account",
+    "body": "Hello,\n\nMy landlord has asked for a letter confirming I hold an account with you. Can you send one by email?\n\nSam Walsh",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-052",
+    "from": "Amira Okafor",
+    "subject": "Early settlement figure",
+    "body": "Dear team,\n\nI would like to pay off loan LN-17592 in full. Please send me the settlement amount as of 04 May 2026 and any early repayment charges.\n\nRegards,\nAmira Okafor",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-053",
+    "from": "Kofi Reyes",
+    "subject": "Incorrect data on my credit file",
+    "body": "Hello,\n\nYou reported a missed payment to the credit agencies for 15 Oct 2026, but I never missed it. This is damaging my credit score. Please correct it immediately; I am considering taking this further.\n\nKofi Reyes",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-054",
+    "from": "Amira Reyes",
+    "subject": "Missed payment on loan LN-76542",
+    "body": "Hello,\n\nI missed this month's instalment on loan LN-76542 because my salary was delayed. I can pay $25,000 on 24 Feb 2026. Please let me know if there is a late fee.\n\nAmira Reyes",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-055",
+    "from": "Mei Brandt",
+    "subject": "Do you offer savings accounts?",
+    "body": "Good morning,\n\nI am a current customer and wondered whether you also offer savings products, or only loans.\n\nMei Brandt",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-056",
+    "from": "Lena Khan",
+    "subject": "Request to change my payment date",
+    "body": "Hi,\n\nMy salary now arrives on the 25th. Can the due date for loan RC-10074 be moved from the 5th to the 28th?\n\nThanks,\nLena Khan",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-057",
+    "from": "Maria Adeyemi",
+    "subject": "Request to change my payment date",
+    "body": "Hi,\n\nMy salary now arrives on the 25th. Can the due date for loan LN-59672 be moved from the 5th to the 28th?\n\nThanks,\nMaria Adeyemi",
+    "expected_queue": "repayment"
+  },
+  {
+    "id": "EM-058",
+    "from": "Maria Hart",
+    "subject": "Formal complaint - wrong charge",
+    "body": "To whom it may concern,\n\nI was charged a late fee of $3,500 on 27 Oct 2026 even though my payment arrived on time. This is unacceptable. I want the fee refunded and a written explanation.\n\nMaria Hart",
+    "expected_queue": "complaint"
+  },
+  {
+    "id": "EM-059",
+    "from": "Priya Adeyemi",
+    "subject": "Request for a letter confirming my account",
+    "body": "Hello,\n\nMy landlord has asked for a letter confirming I hold an account with you. Can you send one by email?\n\nPriya Adeyemi",
+    "expected_queue": "general"
+  },
+  {
+    "id": "EM-060",
+    "from": "Ravi Costa",
+    "subject": "How do I log in to the online portal?",
+    "body": "Dear team,\n\nI cannot find the link to the customer portal and I forgot my username. Could you point me in the right direction?\n\nRavi Costa",
+    "expected_queue": "general"
+  }
+]
